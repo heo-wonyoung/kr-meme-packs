@@ -1,0 +1,104 @@
+{
+  "cesp_version": "1.0",
+  "name": "kr_kdh",
+  "display_name": "김동현 밈 (Stun Gun KDH)",
+  "version": "1.0.0",
+  "author": {
+    "name": "young",
+    "github": "heo-wonyoung"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "ko",
+  "description": "UFC 김동현 매미킴 밈 사운드 팩",
+  "tags": ["korean", "meme", "김동현", "매미킴", "UFC"],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/good_partner.mp3",
+          "label": "굿 파트너"
+        },
+        {
+          "file": "sounds/best_here.mp3",
+          "label": "여기서 제일 잘하는 사람이야"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/strong_strong.mp3",
+          "label": "스트롱 스트롱"
+        },
+        {
+          "file": "sounds/smooth_technical.mp3",
+          "label": "기술적으로 부드럽게"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/undong_mani.mp3",
+          "label": "운동 많이 된다"
+        },
+        {
+          "file": "sounds/doum_mani.mp3",
+          "label": "진짜 도움 많이 되고 있어"
+        },
+        {
+          "file": "sounds/yesul_yesul.mp3",
+          "label": "예술이다 예술"
+        },
+        {
+          "file": "sounds/daehwa_doenda.mp3",
+          "label": "대화가 된다"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/stress_mani.mp3",
+          "label": "오늘 스트레스 많이 받을 거야"
+        },
+        {
+          "file": "sounds/stress_pilyohada.mp3",
+          "label": "그런 스트레스도 필요하다"
+        },
+        {
+          "file": "sounds/jagi_jeon.mp3",
+          "label": "오늘 자기 전에 생각 많이 날 거야"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/cheryeokjeon.mp3",
+          "label": "체력전으로 가야지"
+        },
+        {
+          "file": "sounds/sangdae_sege.mp3",
+          "label": "상대 세게 나온다"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/stress_jigeum.mp3",
+          "label": "지금 스트레스 되게 받는다"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/hanpan_swillae.mp3",
+          "label": "한 판 쉴래? 근데 남들은 안 쉬어"
+        }
+      ]
+    }
+  }
+}
